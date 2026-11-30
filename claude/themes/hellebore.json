@@ -1,0 +1,25 @@
+{
+  "name": "hellebore",
+  "base": "dark",
+  "overrides": {
+    "claude": "#3dff6e",
+    "claudeShimmer": "#a6f0c0",
+    "text": "#dfe6e1",
+    "inverseText": "#181d1a",
+    "inactive": "#a9b5ac",
+    "inactiveShimmer": "#dfe6e1",
+    "subtle": "#7d8a81",
+    "promptBorder": "#3dff6e",
+    "promptBorderShimmer": "#a6f0c0",
+    "suggestion": "#52d6a4",
+    "permission": "#52d6a4",
+    "remember": "#a6f0c0",
+    "success": "#3dff6e",
+    "warning": "#ffc95c",
+    "error": "#ff6b6b",
+    "diffAdded": "#1a3822",
+    "diffRemoved": "#3d1d22",
+    "userMessageBackground": "#1f5c35",
+    "selectionBg": "#212a24"
+  }
+}

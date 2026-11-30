@@ -1,0 +1,14 @@
+--color=bg:#181d1a,fg:#dfe6e1
+--color=bg+:#212a24,fg+:#ffffff
+--color=hl:#3dff6e,hl+:#3dff6e
+--color=info:#7d8a81
+--color=prompt:#3dff6e
+--color=pointer:#3dff6e
+--color=marker:#c4f27a
+--color=spinner:#3dff6e
+--color=header:#52d6a4
+--color=border:#404c43
+--color=separator:#2e3731
+--color=scrollbar:#7d8a81
+--color=gutter:#181d1a
+--color=query:#ffffff

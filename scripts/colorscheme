@@ -1,27 +1,26 @@
 #!/bin/bash
 
-DARK=peony
-LIGHT=snowdrop
+DEFAULT=peony
 CONFIGS="$(cd "$(dirname "$0")/.." && pwd)"
 STATE="$HOME/.local/state/colorscheme"
 
 current_colorscheme() {
-  cat "$STATE/name" 2>/dev/null || echo "$DARK"
+  cat "$STATE/name" 2>/dev/null || echo "$DEFAULT"
 }
 
-toggled_colorscheme() {
-  if [[ $(current_colorscheme) == "$DARK" ]]; then
-    echo "$LIGHT"
-  else
-    echo "$DARK"
-  fi
+next_colorscheme() {
+  case $(current_colorscheme) in
+    peony) echo hellebore ;;
+    hellebore) echo snowdrop ;;
+    *) echo peony ;;
+  esac
 }
 
 ensure_known() {
   local name=$1
 
   if [[ ! -f "$CONFIGS/fzf/$name" ]]; then
-    echo "Unknown colorscheme: $name (expected $DARK or $LIGHT)" >&2
+    echo "Unknown colorscheme: $name (expected peony, hellebore or snowdrop)" >&2
     exit 1
   fi
 }
@@ -50,7 +49,7 @@ set_claude_theme() {
 }
 
 main() {
-  local name=${1:-$(toggled_colorscheme)}
+  local name=${1:-$(next_colorscheme)}
 
   ensure_known "$name"
   write_state "$name"
