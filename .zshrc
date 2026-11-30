@@ -90,6 +90,7 @@ alias ll='ls -lh'
 alias ls='ls -F --color=auto'
 alias tok='tokei'
 alias vim='nvim'
+alias vimdiff='nvim -d'
 
 _fzf_complete_git() {
   ARGS="$@"
