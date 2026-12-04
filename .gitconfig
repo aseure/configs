@@ -1,16 +1,17 @@
 [user]
 	name = Anthony Seure
 	email = anthony.seure@gmail.com
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHDMi+tIKkODE/nbifNudlytNFep/0sUHwDxWiq0gcSZ
 [tag]
-  sort = version:refname
+	sort = version:refname
 [branch]
-  sort = -committerdate
+	sort = -committerdate
 [diff]
-  algorithm = histogram
-  wsErrorHighlight = all
+	algorithm = histogram
+	wsErrorHighlight = all
 [fetch]
-  prune = true
-  all = true
+	prune = true
+	all = true
 [color]
 	ui = true
 	branch = true
@@ -18,7 +19,7 @@
 	interactive = true
 	status = true
 [color "diff"]
-  whitespace = red reverse
+	whitespace = red reverse
 [alias]
 	br = branch
 	ci = commit
@@ -39,12 +40,12 @@
 [github]
 	user = aseure
 [rerere]
-  enabled = true
-  autoUpdate = false
+	enabled = true
+	autoUpdate = false
 [rebase]
-  updateRefs = true
+	updateRefs = true
 [includeIf "gitdir:~/work/"]
-  path = ~/.gitconfig-work
+	path = ~/.gitconfig-work
 [advice]
 	skippedCherryPicks = false
 [filter "lfs"]
@@ -52,3 +53,9 @@
 	clean = git-lfs clean -- %f
 	smudge = git-lfs smudge -- %f
 	process = git-lfs filter-process
+[gpg]
+	format = ssh
+[gpg "ssh"]
+	program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
+[commit]
+	gpgsign = true
