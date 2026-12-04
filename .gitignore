@@ -8,4 +8,5 @@
 .zfunctions/pure/
 .zshenv
 claude/skills/synced/
+claude/skills/.trash/
 nvim.log
