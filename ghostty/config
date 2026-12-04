@@ -47,10 +47,10 @@ keybind = cmd+d=new_split:right
 keybind = chain=equalize_splits
 keybind = cmd+shift+d=new_split:down
 keybind = chain=equalize_splits
-keybind = cmd+f=toggle_quick_terminal
+keybind = cmd+u=toggle_quick_terminal
 keybind = cmd+backquote=goto_window:next
 keybind = cmd+shift+backquote=goto_window:previous
 keybind = cmd+shift+,=move_tab:-1
 keybind = cmd+shift+.=move_tab:1
 keybind = cmd+r=reload_config
-keybind = cmd+/=start_search
+keybind = cmd+f=start_search
