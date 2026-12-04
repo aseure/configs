@@ -3,6 +3,8 @@ local function configure_repl()
 	vim.g["conjure#client#clojure#nrepl#connection#auto_repl#cmd"] = "clojure -M:nrepl --port $port"
 	vim.g["conjure#client#clojure#nrepl#connection#auto_repl#hidden"] = true
 	vim.g["conjure#log#botright"] = true
+	vim.g["conjure#log#jump_to_latest#enabled"] = true
+	vim.g["conjure#log#jump_to_latest#cursor_scroll_position"] = "last"
 end
 
 local function disable_mappings_handled_by_lsp()
