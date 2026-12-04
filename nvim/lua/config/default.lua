@@ -126,6 +126,13 @@ vim.api.nvim_create_autocmd("FileType", {
 	end,
 })
 
+vim.api.nvim_create_autocmd("FileType", {
+	pattern = "gitconfig",
+	callback = function()
+		vim.opt_local.expandtab = false
+	end,
+})
+
 vim.api.nvim_create_autocmd("TermOpen", {
 	pattern = "*",
 	command = "setlocal nonumber",
