@@ -82,6 +82,7 @@ export PIP_REQUIRE_VIRTUALENV="1"
 export RIPGREP_CONFIG_PATH="$HOME/.config/.ripgreprc"
 export SAVEHIST="10000"
 export ZLE_REMOVE_SUFFIX_CHARS=$' \t\n;&'
+export SSH_AUTH_SOCK="$HOME/Library/Group\ Containers/2BUA8C4S2C.com.1password/t/agent.sock"
 
 alias gui='gitui'
 alias k='kubectl'
