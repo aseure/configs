@@ -33,7 +33,7 @@ link() {
 }
 
 link_configs() {
-  mkdir -p ~/.config ~/.claude
+  mkdir -p ~/.config ~/.claude ~/.clojure
 
   link .gitconfig ~/.gitconfig
   link .gitignore_global ~/.gitignore_global
@@ -47,6 +47,7 @@ link_configs() {
   link claude/CLAUDE.md ~/.claude/CLAUDE.md
   link claude/skills ~/.claude/skills
   link claude/themes ~/.claude/themes
+  link clojure/deps.edn ~/.clojure/deps.edn
 }
 
 install_git_completion() {

@@ -13,11 +13,15 @@
 .bloop/
 .build/
 .classpath
+.clj-kondo/.cache/
+.cpcache/
 .expert/
 .git
 .idea
+.lsp/.cache/
 .metals/
 .mypy_cache/
+.nrepl-port
 .project
 .pytest_cache/
 .ruff_cache/

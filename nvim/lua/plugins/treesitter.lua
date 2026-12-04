@@ -24,6 +24,7 @@ return {
 				"bash",
 				"c",
 				"caddy",
+				"clojure",
 				"cmake",
 				"comment",
 				"cpp",

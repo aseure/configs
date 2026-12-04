@@ -1,0 +1,9 @@
+{
+  :aliases {
+    ;; Add cross-project aliases here
+    :nrepl {:extra-deps {nrepl/nrepl {:mvn/version "1.8.0"}
+                         cider/cider-nrepl {:mvn/version "0.64.1"}}
+            :main-opts ["-m" "nrepl.cmdline"
+                        "--middleware" "[cider.nrepl/cider-middleware]"]}
+  }
+}

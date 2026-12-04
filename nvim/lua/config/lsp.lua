@@ -87,6 +87,7 @@ vim.api.nvim_create_autocmd("FileType", {
 
 vim.lsp.enable({
 	"bashls",
+	"clojure_lsp",
 	"dexter",
 	"eslint",
 	"lua_ls",
