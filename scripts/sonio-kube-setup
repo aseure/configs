@@ -13,7 +13,8 @@ main() {
   rm -f ~/.kube/config
   add_cluster sonio-prod-rw us-east-2 prd-use2
   add_cluster sonio-prod-rw eu-west-3 prd-euw3
-  add_cluster sonio-staging-admin eu-west-3 stg-euw3
+  add_cluster sonio-staging-rw eu-west-3 stg-euw3
+  add_cluster sonio-ops-admin eu-west-3 ops-euw3
 }
 
 main
