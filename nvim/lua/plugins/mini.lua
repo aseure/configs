@@ -24,6 +24,12 @@ end
 local function setup_ai()
 	local spec_treesitter = require("mini.ai").gen_spec.treesitter
 	require("mini.ai").setup({
+		mappings = {
+			around_next = "aN",
+			inside_next = "iN",
+			around_last = "aL",
+			inside_last = "iL",
+		},
 		custom_textobjects = {
 			F = spec_treesitter({ a = "@function.outer", i = "@function.inner" }),
 			c = spec_treesitter({ a = "@class.outer", i = "@class.inner" }),
