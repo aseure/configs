@@ -2,9 +2,6 @@
 vim.g.mapleader = " "
 vim.g.maplocalleader = ","
 
--- Hide highlighting for search results
-vim.keymap.set("n", "<C-h>", ":noh<CR>")
-
 -- Navigate up and down while keeping the buffer centered
 vim.keymap.set("n", "<C-d>", "<C-d>zz")
 vim.keymap.set("n", "<C-u>", "<C-u>zz")
