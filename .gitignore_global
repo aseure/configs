@@ -1,7 +1,8 @@
 **/.claude/**/*.local.json
 **/.claude/.cc-writes/
-**/.claude/skills/synced/
+**/.claude/settings.local.json
 **/.claude/skills/.trash/
+**/.claude/skills/synced/
 **/sandbox
 *.DS_Store
 *.bak
